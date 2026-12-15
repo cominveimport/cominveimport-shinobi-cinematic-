@@ -1,0 +1,23 @@
+{
+  "name": "shinobi-four-summons",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editable 30-second cinematic vertical reel: SHINOBI — La guerra de las cuatro invocaciones",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts ShinobiReel out/shinobi-four-summons.mp4",
+    "still": "remotion still src/index.ts ShinobiReel out/preview.png",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.",
+    "@remotion/google-fonts": "4.0.",
+    "remotion": "4.0.",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.7.2"
+  }
+}
