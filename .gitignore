@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+venv/
+.env
+.DS_Store
+renders/*
+!renders/.gitkeep
+assets/audio/*
+!assets/audio/.gitkeep
+assets/scenes/*
+!assets/scenes/.gitkeep
