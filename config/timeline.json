@@ -1,0 +1,47 @@
+{
+  "project": "SHINOBI — La guerra de las cuatro invocaciones",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 30,
+    "aspect_ratio": "9:16"
+  },
+  "scenes": [
+    {
+      "id": "01",
+      "file": "assets/scenes/01-aldea-del-rayo.mp4",
+      "duration": 7.5,
+      "title": "ALDEA DEL RAYO",
+      "subtitle": "Una nueva era comienza"
+    },
+    {
+      "id": "02",
+      "file": "assets/scenes/02-cuatro-shinobi.mp4",
+      "duration": 7.5,
+      "title": "CUATRO SHINOBI",
+      "subtitle": "Cuatro destinos. Un solo campo de batalla."
+    },
+    {
+      "id": "03",
+      "file": "assets/scenes/03-invocaciones.mp4",
+      "duration": 7.5,
+      "title": "EL PODER DESPIERTA",
+      "subtitle": "Las invocaciones responden"
+    },
+    {
+      "id": "04",
+      "file": "assets/scenes/04-confrontacion.mp4",
+      "duration": 7.5,
+      "title": "LA GUERRA DE LAS CUATRO INVOCACIONES",
+      "subtitle": "El poder decidirá el destino"
+    }
+  ],
+  "audio": {
+    "voice": "assets/audio/narration.wav",
+    "music": "assets/audio/music.wav",
+    "voice_gain": 1,
+    "music_gain": 0.22,
+    "fade_seconds": 0.6
+  }
+}
