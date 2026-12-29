@@ -181,7 +181,7 @@ def main() -> int:
             audio_index = 2 if voice else 1
             filters.append(
                 f"[{audio_index}:a]aresample=48000,volume={audio.get('music_gain', 0.22)},"
-                f"afade=t=out:st=max(0\\,{float(fmt['duration_seconds']) - 2:g}):d=2[music]"
+                f"afade=t=out:st={max(0.0, float(fmt['duration_seconds']) - 2):g}:d=2[music]"
             )
             audio_labels.append("[music]")
 
