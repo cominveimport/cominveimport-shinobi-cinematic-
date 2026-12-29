@@ -1,4 +1,4 @@
-name: Validate reel project
+name: Validate SHINOBI renderer
 
 on:
   push:
@@ -6,15 +6,22 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-      - name: Validate timeline JSON
-        run: python -m json.tool config/timeline.json > /dev/null
+          python-version: "3.12"
+      - name: Validate timeline and duration
+        run: python scripts/render.py --validate-only
       - name: Compile renderer
         run: python -m py_compile scripts/render.py
+      - name: Validate JSON
+        run: python -m json.tool config/timeline.json > /dev/null
