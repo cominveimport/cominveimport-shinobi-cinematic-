@@ -7,12 +7,12 @@ Proyecto independiente para montar un reel cinematográfico de **30 segundos**, 
 - [x] Estructura del proyecto en GitHub.
 - [x] Timeline de cuatro secuencias.
 - [x] Guion de narración en español latino.
-- [x] Pipeline de montaje FFmpeg con validación de fuentes.
+- [x] Pipeline FFmpeg con títulos/subtítulos, validación de fuentes y mezcla de audio flexible.\n- [x] Validación automática de configuración y sintaxis en GitHub Actions.
 - [ ] Clips cinematográficos finales.
 - [ ] Voz final y música original/licenciada.
 - [ ] Render de revisión y aprobación.
 
-El montaje no inventa ni sustituye material ausente: si faltan clips o audio, el script informa qué falta y se detiene.
+El montaje no inventa clips ausentes: informa qué falta y se detiene. Los títulos y subtítulos del timeline se incrustan en cada escena. Voz y música se mezclan de forma independiente; una pista ausente no impide una revisión.
 
 ## Secuencias
 
