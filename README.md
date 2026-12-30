@@ -7,7 +7,8 @@ Proyecto independiente para montar un reel cinematográfico de **30 segundos**, 
 - [x] Estructura del proyecto en GitHub.
 - [x] Timeline de cuatro secuencias.
 - [x] Guion de narración en español latino.
-- [x] Pipeline FFmpeg con títulos/subtítulos, validación de fuentes y mezcla de audio flexible.\n- [x] Validación automática de configuración y sintaxis en GitHub Actions.
+- [x] Pipeline FFmpeg con títulos/subtítulos, validación de fuentes y mezcla de audio flexible.
+- [x] Validación automática de configuración y sintaxis en GitHub Actions.
 - [ ] Clips cinematográficos finales.
 - [ ] Voz final y música original/licenciada.
 - [ ] Render de revisión y aprobación.
