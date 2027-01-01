@@ -7,10 +7,14 @@ Proyecto independiente para montar un reel cinematográfico de **30 segundos**, 
 - [x] Estructura del proyecto en GitHub.
 - [x] Timeline de cuatro secuencias.
 - [x] Guion de narración en español latino.
-- [x] Pipeline FFmpeg con títulos/subtítulos, validación de fuentes y mezcla de audio flexible.\n- [x] Validación automática de configuración y sintaxis en GitHub Actions.
+- [x] Pipeline FFmpeg con títulos/subtítulos, validación de fuentes y mezcla de audio flexible.
+- [x] Validación automática de configuración y sintaxis en GitHub Actions.
+- [x] Brief del plano de invocación japonesa preparado para Muse Video 2 ([ver brief](docs/muse-invocation-shot.md)).
 - [ ] Clips cinematográficos finales.
 - [ ] Voz final y música original/licenciada.
 - [ ] Render de revisión y aprobación.
+
+**Bloqueo actual:** Muse Video 2 no está disponible en el plan conectado. No se ha generado el plano ni se ha sustituido el motor. Los medios fuente tampoco están incorporados al repositorio.
 
 El montaje no inventa clips ausentes: informa qué falta y se detiene. Los títulos y subtítulos del timeline se incrustan en cada escena. Voz y música se mezclan de forma independiente; una pista ausente no impide una revisión.
 
